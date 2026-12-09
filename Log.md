@@ -1,0 +1,5 @@
+## This is version 1.00.
+
+# The build is still going on and I have configured React,JS,Express,Mongoose and Tailwind.
+
+Note: This is the initial phase and we are done with dependency for now :)
