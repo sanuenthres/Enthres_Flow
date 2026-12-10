@@ -21,3 +21,6 @@ Note: This is the initial phase and we are done with dependency for now :)
 
 - Timestamp: 8:39PM
   --- Added Registration form for users willing to create account, offcourse it has a redirector to login if clicking sign up was a mere mistake XD.
+
+- Timestamp: 9:06PM
+  --- Configured my register form with react state so that the input and their value becomes controlled and later they can be used for further DB and backend work.
