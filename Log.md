@@ -11,3 +11,13 @@ Note: This is the initial phase and we are done with dependency for now :)
 
 - Time Stamp: 8:49PM
   --- Added Navbar with brand, features, about, login and signup.
+
+### December'26
+
+#### Date: 10th
+
+- Timestamp: 8:10PM
+  --- Made the Navbar responsive now the features and about links will remain hidden on smaller devices.
+
+- Timestamp: 8:39PM
+  --- Added Registration form for users willing to create account, offcourse it has a redirector to login if clicking sign up was a mere mistake XD.
