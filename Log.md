@@ -31,3 +31,6 @@ Note: This is the initial phase and we are done with dependency for now :)
 
   - Timestamp: 8:24PM
     --- Implemented backend with express,backend development has now begun.
+
+  - Timestamp: 9:08PM
+    --- Added POST api to recieve user data after they submit form on register in frontend. api endpoint during local development -> **https://localhost:5000/api/register**.
