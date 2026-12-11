@@ -24,3 +24,10 @@ Note: This is the initial phase and we are done with dependency for now :)
 
 - Timestamp: 9:06PM
   --- Configured my register form with react state so that the input and their value becomes controlled and later they can be used for further DB and backend work.
+
+  ### Date 11th
+  - Timestamp: 8:05PM
+    --- Implemented form validation for user input, it's for testing and very limited.
+
+  - Timestamp: 8:24PM
+    --- Implemented backend with express,backend development has now begun.
