@@ -7,7 +7,17 @@ export default function Register() {
 
   function submitHandler(e) {
     e.preventDefault();
-    alert("clicked");
+
+    // input validation
+    if (!fullName.trim() || !email.trim() || !password.trim()) {
+      return alert("Details are missing");
+    }
+
+    if (password.length < 8) {
+      return alert("Password must be atleast 8 characters");
+    }
+
+    alert("Validation successful");
   }
 
   return (
@@ -21,6 +31,7 @@ export default function Register() {
 
       <label htmlFor="fullNameInp">Full name</label>
       <input
+        required
         value={fullName}
         onChange={(e) => setFullName(e.target.value)}
         id="fullNameInp"
@@ -31,6 +42,7 @@ export default function Register() {
 
       <label htmlFor="userEmailInp">Email address</label>
       <input
+        required
         value={email}
         onChange={(e) => setEmail(e.target.value)}
         id="userEmailInp"
@@ -41,6 +53,7 @@ export default function Register() {
 
       <label htmlFor="userPasswordInp">Password</label>
       <input
+        required
         value={password}
         onChange={(e) => setPassword(e.target.value)}
         id="userPasswordInp"
